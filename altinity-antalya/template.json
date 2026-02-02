@@ -1,0 +1,16 @@
+{
+  "system": "Altinity ☁️ (aws, iceberg, antalya)",
+  "proprietary": "yes",
+  "hardware": "cpu",
+  "tuned": "no",
+  "tags": [
+    "C++",
+    "column-oriented",
+    "ClickHouse derivative",
+    "managed",
+    "aws",
+    "iceberg",
+    "object-storage",
+    "lukewarm-cold-run"
+  ]
+}
