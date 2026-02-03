@@ -11,6 +11,8 @@ This scenario benchmarks ClickBench queries against an Iceberg table stored on S
 | Data lake | `lake-demo` | Iceberg warehouse backed by S3. |
 | Iceberg catalog | `ice_direct` | Catalog name used in SQL (`ice_direct.\`clickbench.hits5\``). |
 
+Tested version: `25.8.14.20001.altinityantalya`.
+
 ## Reference docs
 
 - Altinity.Cloud cluster quickstart: https://docs.altinity.com/altinitycloud/quickstartguide/clusterfirsttime/
@@ -47,6 +49,8 @@ This scenario benchmarks ClickBench queries against an Iceberg table stored on S
 | `results/swarm-m7g.large-1x.json` | 1 | `m7g.large` spot | $200.43 |
 | `results/swarm-m7g.large-5x.json` | 5 | `m7g.large` spot | $1002.14 |
 | `results/swarm-c7g.2xlarge-2x.json` | 2 | `c7g.2xlarge` spot | $730.96 |
+| `results/swarm-c7g.2xlarge-main-1x.json` | 1 | main: `c7g.2xlarge`, swarm: `c7g.2xlarge` | $283.20 + $365.48 |
+| `results/swarm-c7g.2xlarge-main-2x.json` | 2 | main: `c7g.2xlarge`, swarm: `c7g.2xlarge` | $283.20 + $730.96 |
 
 ## Demo-friendly endpoints and names
 
